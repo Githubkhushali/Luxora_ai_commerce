@@ -1,0 +1,37 @@
+# Node / React
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Spring Boot / Java
+target/
+*.log
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# SQL / DB
+*.sql
+*.db
+
+# AI / Python (if used)
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Misc secrets
+*.env
